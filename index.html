@@ -3,254 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>MADXROHIT FULL PRO</title>
+<title>Update App</title>
 
 <style>
-
 *{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Arial,sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
 }
 
 body{
-background:#f4f6fb;
-transition:.3s;
-padding-bottom:70px;
-}
-
-body.dark{
-background:#0f172a;
-color:#fff;
-}
-
-/* Header */
-
-.header{
-background:linear-gradient(135deg,#ff512f,#dd2476);
-padding:18px;
-text-align:center;
-font-size:22px;
-font-weight:bold;
-color:#fff;
-box-shadow:0 4px 12px rgba(0,0,0,.2);
-}
-
-/* Search */
-
-.topbar{
-display:flex;
-gap:10px;
-padding:12px;
-}
-
-#search{
-flex:1;
-padding:12px;
-border-radius:12px;
-border:1px solid #ddd;
-outline:none;
-font-size:15px;
-}
-
-.darkBtn{
-padding:12px;
-border:none;
-border-radius:12px;
-background:#111;
-color:#fff;
-cursor:pointer;
-}
-
-/* Social */
-
-.social{
-display:flex;
-justify-content:center;
-gap:10px;
-padding:10px;
-}
-
-.social a{
-text-decoration:none;
-color:#fff;
-padding:10px 16px;
-border-radius:10px;
-font-size:14px;
-font-weight:bold;
-}
-
-.telegram{
-background:#229ED9;
-}
-
-.whatsapp{
-background:#25D366;
-}
-
-/* App Cards */
-
-.container{
-padding:12px;
-display:flex;
-flex-direction:column;
-gap:12px;
+    min-height:100vh;
+    background:#0b1026;
+    display:flex;
+    justify-content:center;
+    align-items:center;
 }
 
 .card{
-display:flex;
-gap:12px;
-background:#fff;
-padding:12px;
-border-radius:18px;
-box-shadow:0 3px 10px rgba(0,0,0,.08);
+    width:90%;
+    max-width:430px;
+    background:#111735;
+    padding:35px 20px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 10px 35px #050816;
 }
 
-body.dark .card{
-background:#1e293b;
+.icon{
+    width:90px;
+    height:90px;
+    margin:auto;
+    background:#202657;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:42px;
+    margin-bottom:25px;
 }
 
-.card img{
-width:60px;
-height:60px;
-border-radius:12px;
-object-fit:cover;
+h1{
+    color:white;
+    font-size:30px;
+    margin-bottom:15px;
 }
 
-.name{
-font-size:18px;
-font-weight:bold;
+p{
+    color:#b9bbce;
+    font-size:17px;
+    line-height:1.6;
+}
+
+.tags{
+    margin:25px 0;
+    display:flex;
+    justify-content:center;
+    gap:10px;
 }
 
 .tag{
-margin-top:4px;
-font-size:13px;
-color:#777;
+    background:#202657;
+    color:#8585ff;
+    padding:8px 16px;
+    border-radius:20px;
+    font-size:13px;
+}
+
+
+/* Buttons */
+
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:20px;
 }
 
 .btn{
-display:inline-block;
-margin-top:8px;
-padding:9px 18px;
-border-radius:10px;
-background:#4f46e5;
-color:#fff;
-text-decoration:none;
-font-size:14px;
+    text-decoration:none;
+    color:white;
+    padding:12px 22px;
+    border-radius:14px;
+    font-size:15px;
+    font-weight:bold;
+    transition:0.3s;
 }
 
-/* Popup */
-
-.popup{
-position:fixed;
-left:0;
-top:0;
-width:100%;
-height:100%;
-background:rgba(0,0,0,.65);
-display:flex;
-justify-content:center;
-align-items:center;
-z-index:9999;
+.whatsapp{
+    background:linear-gradient(135deg,#25D366,#128C7E);
+    box-shadow:0 5px 15px #0f6b5e;
 }
 
-.popupBox{
-width:320px;
-background:#fff;
-padding:22px;
-border-radius:18px;
-text-align:center;
-position:relative;
-animation:zoom .3s;
+.telegram{
+    background:linear-gradient(135deg,#29b6f6,#1976d2);
+    box-shadow:0 5px 15px #155a9c;
 }
 
-body.dark .popupBox{
-background:#1e293b;
-color:#fff;
+.btn:hover{
+    transform:translateY(-3px);
+    opacity:0.9;
 }
 
-@keyframes zoom{
 
-from{
-
-transform:scale(.8);
-
-opacity:0;
-
-}
-
-to{
-
-transform:scale(1);
-
-opacity:1;
-
-}
-
-}
-.closeTop{
-position:absolute;
-right:12px;
-top:10px;
-background:none;
-border:none;
-font-size:24px;
-cursor:pointer;
-}
-
-.popupBox h2{
-margin:10px 0;
-font-size:22px;
-color:#ff512f;
-}
-
-.popupBox p{
-margin:15px 0;
-line-height:22px;
-font-size:15px;
-}
-
-.popupBtn{
-display:block;
-text-decoration:none;
-color:#fff;
-padding:12px;
-margin:10px 0;
-border-radius:10px;
-font-weight:bold;
-}
-
-.popupClose{
-margin-top:12px;
-padding:12px 25px;
-border:none;
-border-radius:10px;
-background:#ff512f;
-color:#fff;
-font-size:15px;
-cursor:pointer;
-}
-
-/* Running Notice */
-
-.notice{
-position:fixed;
-left:0;
-bottom:0;
-width:100%;
-background:linear-gradient(90deg,#ff512f,#dd2476);
-color:#fff;
-padding:10px 0;
-font-size:14px;
-font-weight:bold;
-z-index:999;
-box-shadow:0 -2px 8px rgba(0,0,0,.2);
-}
-
-.notice marquee{
-width:100%;
+.footer{
+    margin-top:30px;
+    color:#7778ee;
+    font-size:15px;
+    letter-spacing:2px;
 }
 
 </style>
@@ -258,417 +119,41 @@ width:100%;
 
 <body>
 
-<div class="header">
-🚀 MADXROHIT ALL APPS
+<div class="card">
+
+<div class="icon">🚀</div>
+
+<h1>Update App</h1>
+
+<p>
+App ka new update aa raha hai.<br>
+Naye features aur improvements add ho rahe hain.<br>
+Please thodi der baad app open kare.
+</p>
+
+<div class="tags">
+<div class="tag">EDUCATION</div>
+<div class="tag">FREE</div>
+<div class="tag">NO SELL</div>
 </div>
 
-<div class="topbar">
 
-<input
-type="text"
-id="search"
-placeholder="Search apps...">
+<div class="buttons">
 
-<button
-class="darkBtn"
-onclick="toggleDark()">
-🌙
-</button>
-
-</div>
-
-<div class="social">
-
-<a
-class="telegram"
-href="https://t.me/Study_group_App"
-target="_blank">
-Telegram
-</a>
-
-<a
-class="whatsapp"
-href="https://whatsapp.com/channel/0029Vb6FhReEquiLz1jNH00o"
-target="_blank">
+<a class="btn whatsapp" href="https://whatsapp.com/channel/0029Vb6FhReEquiLz1jNH00o" target="_blank">
 WhatsApp
 </a>
 
-</div>
-
-<div id="app" class="container"></div>
-
-<!-- Welcome Popup -->
-
-<div id="popup" class="popup">
-
-<div class="popupBox">
-
-<button
-class="closeTop"
-onclick="closePopup()">
-✕
-</button>
-
-<h2>Welcome To MADXROHIT</h2>
-
-<p>
-Join our Telegram & WhatsApp Channel
-for Latest Apps, Courses & Updates.
-</p>
-
-<a
-class="popupBtn telegram"
-href="https://t.me/Study_group_App"
-target="_blank">
-📢 Join Telegram
-</a>
-
-<a
-class="popupBtn whatsapp"
-href="https://whatsapp.com/channel/0029Vb6FhReEquiLz1jNH00o"
-target="_blank">
-💬 Join WhatsApp
-</a>
-
-<button
-class="popupClose"
-onclick="closePopup()">
-Continue
-</button>
-
-</div>
-
-</div>
-
-<script>  
-  const data = {
-apps:[
-
-{
-"name":"KHAN GLOBAL STUDIES",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuCiwfy76ica73byqKIURXqN2Zi2h2Sdw0VJooGkXsyg&s",
-"study_link":"https://kgsfreebatchall.vercel.app/",
-"tag":"Popular"
-},
-
-{
-"name":"SELECTION WAY TEST SERIES",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRquIqVyakcgsPuAsFkSm34nPLKZ_IY2W0-Rj5sd1-T-g&s=10",
-"study_link":"https://testrankingfree.vercel.app/",
-"tag":"Popular"
-},
-
-{
-"name":"STUDY IQ",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxhQ7uIPWu_D8K_xsqsNscViPXM3QiKUAHIXD9Hkontw&s",
-"study_link":"https://sangam.free.nf/studyiq/",
-"tag":""
-},
-
-{
-"name":"SACHIN ACADEMY App 1",
-"image":"https://i.postimg.cc/MphZTcLR/image-search-1783742533521.jpg",
-"study_link":"https://sangam.free.nf/SCN/sachin1.php",
-"tag":""
-},
-
-{
-"name":"SACHIN ACADEMY App 2",
-"image":"https://i.postimg.cc/MphZTcLR/image-search-1783742533521.jpg",
-"study_link":"https://sachinclassex1.vercel.app",
-"tag":"New"
-},
-
-{
-"name":"TESTBOOK Update",
-"image":"https://play-lh.googleusercontent.com/oZKb4MS_3fA2URqyMW2QvWqm7Bhjikz_L8002o4VLpIfVUmcVXZUa1OI0r5QS_8b3XA=w240-h480-rw",
-"study_link":"http://Sdvmock.page.gd",
-"tag":"Test❤‍🔥"
-},
-
-{
-"name":"CDS JOURNEY",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS72szB7OQoXI1HfSnyzGvSmwXk5fNhmbn7V_1dZlZbjA&s=10",
-"study_link":"https://cds-journey-omega.vercel.app/",
-"tag":"CDS🇮🇳"
-},
-
-{
-"name":"PHYSICS WALLAH",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1plcMrWwVtz1_zK8I6kbPtktbGikeJ55Ukuaad408XQ&s",
-"study_link":"https://pwthor.live/auth",
-"tag":"Trending"
-},
-
-{
-"name":"Next Topper",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1IXk64isT48glTv-5DobS3YZdAsGHOQV9J3q8IPy8i4kKhyWAcgRWLAEw&s=10",
-"study_link":"https://learnfree4u.online/NEXT/NEXT/",
-"tag":"Popular"
-},
-
-{
-"name":"CW CTET",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAB_URIwHn37n8wv-FR6lhXAS7clYsz2wD_VbdNlJlGVj6S3KVb1i0cXbi&s=10",
-"study_link":"https://sangam.free.nf/CW/course_index.html",
-"tag":"New"
-},
-  
-{
-"name":"CAREERWILL",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmYE_faasYwfAs0rQKDf4GcuoV7_Ws6ZUqWwmIpuHVSw&s",
-"study_link":"https://allinonex.freedev.app/cww/",
-"tag":"New"
-},
-
-{
-"name":"VIBRANT ACADEMY",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTmuYdKB7UQncU20kBaRb77EZ0ud1wr_Eusl-E_NMvDQ&s=10",
-"study_link":"https://learnbyakp.online/vibrant1",
-"tag":"New"
-},
-
-{
-"name":"UNACADEMY",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMoD260MXEH1aYOimogVz-ZN5bBDHcEJlfXcDX4dbHJg&s=10",
-"study_link":"https://rolexcoderz.com/UC/",
-"tag":"New"
-},
-
-{
-"name":"RG VIKRAMJEET",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvpPDIhLQa9pfBaInjOqZgxFsWpDwSWghhJBmHFEti9w&s=10",
-"study_link":"https://madxrohitbihar.github.io/MADXROHITBIHAR/",
-"tag":"Popular"
-},
-
-{
-"name":"AASH EDUCATION",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGEgPfTb5u0BZr9zrh89ZvGyADlKEe5FCwboZyiNwhaw&s",
-"study_link":"https://allinonex.freedev.app/rohit/home.html?domainId=8630",
-"tag":"New"
-},
-
-{
-"name":"Winners Institute",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZgproSM4zVC2GOzDXn_1HkZYJ6IvdhM7kY3btSgUXWg&s=10",
-"study_link":"https://allinonex.freedev.app/rohit/home.html?domainId=8708",
-"tag":"New"
-},
-
-{
-"name":"GYANBINDU",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCFvhxybNgyZB2ctiSjQkoDvGk9KjyK-tG34NGXWwaRA&s=10",
-"study_link":"https://madxrohitbihar.github.io/MADXROHITBIHAR/",
-"tag":"New"
-},
-
-{
-"name":"KAUTILYA CLASSES",
-"image":"https://i.postimg.cc/gkTMQkvN/image-search-1783667928451.png",
-"study_link":"https://allinonex.freedev.app/tkk/home.html?domainId=1235",
-"tag":"New"
-},
-
-{
-"name":"ROJGAR WITH ANKIT",
-"image":"https://i.postimg.cc/fTfdSHbT/image-search-1783668281136.png",
-"study_link":"https://allinonex.freedev.app/rohit/home.html?domainId=876800",
-"tag":"New"
-},
-
-{
-"name":"LAKSHAY CLASSES",
-"image":"https://i.postimg.cc/vHTy5TYz/image-search-1783668410024.jpg",
-"study_link":"https://allinonex.freedev.app/rohit/home.html?domainId=8017",
-"tag":"New"
-},
-
-  {
-"name":"PARMAR ACADEMY",
-"image":"https://i.postimg.cc/vZvCjdZF/image-search-1783668554942.webp",
-"study_link":"https://allinonex.freedev.app/rohit/home.html?domainId=8967",
-"tag":"New"
-},
-
-{
-"name":"SELECTION WAY",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRquIqVyakcgsPuAsFkSm34nPLKZ_IY2W0-Rj5sd1-T-g&s=10",
-"study_link":"https://allinonex.freedev.app/sway/home.html",
-"tag":"New"
-},
-
-{
-"name":"Coding & Skills",
-"image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJFcT30jUWxKpkI8NPfMpaW3B6cNPf8ZLy4dRQH2kKU8XrimIrHV_aJbk&s=10",
-"study_link":"https://gatewayclasses.vercel.app",
-"tag":"Coding"
-},
-
-{
-"name":"FUTUREKUL",
-"image":"https://i.postimg.cc/CK0zWrN0/image-search-1784218678678.png",
-"study_link":"http://Mtaiirus.pages.dev/futurekul",
-"tag":"New"
-},
-
-{
-"name":"APNA COLLEGE",
-"image":"https://i.postimg.cc/jS76CFc0/image-search-1783748117436.png",
-"study_link":"https://allinonex.freedev.app/web/index.html",
-"tag":"New"
-},
-
-{
-"name":"IFAS Academy",
-"image":"https://i.postimg.cc/XJdZmMRz/image-search-1784219774648.png",
-"study_link":"https://sangam.free.nf/IFAS/",
-"tag":"New"
-},
-
-{
-"name":"officer Academy",
-"image":"https://i.postimg.cc/CxD5bHkv/image-search-1783743582527.png",
-"study_link":"https://sangam.free.nf/SCN/officer2.php",
-"tag":"New"
-},
-
-{
-"name":"English Speaking Course by Aleena Rais",
-"image":"https://i.postimg.cc/HL3gCNkf/image-search-1784252251738.png",
-"study_link":"https://rolexcoderz.com/AR/",
-"tag":"New"
-}
-
-]
-};
-  function render(list){
-
-const app=document.getElementById("app");
-
-app.innerHTML="";
-
-list.forEach(a=>{
-
-app.innerHTML+=`
-
-<div class="card">
-
-<img src="${a.image}" alt="${a.name}">
-
-<div style="flex:1">
-
-<div class="name">${a.name}</div>
-
-<div class="tag">${a.tag}</div>
-
-<a class="btn studyBtn"
-href="${a.study_link}"
-target="_blank">
-📚 Study
+<a class="btn telegram" href="https://t.me/Study_group_App" target="_blank">
+Telegram
 </a>
 
 </div>
 
+
+<div class="footer">
+© MADXROHIT • 2025-2050
 </div>
-
-`;
-
-});
-
-bindStudyButtons();
-
-}
-
-render(data.apps);
-
-/* Search */
-
-document.getElementById("search").addEventListener("input",function(){
-
-const value=this.value.toLowerCase();
-
-render(
-
-data.apps.filter(app=>
-
-app.name.toLowerCase().includes(value)
-
-)
-
-);
-
-});
-
-/* Dark Mode */
-
-function toggleDark(){
-
-document.body.classList.toggle("dark");
-
-}
-
-/* Popup */
-
-let pendingLink="";
-
-window.onload=function(){
-
-document.getElementById("popup").style.display="flex";
-
-}
-
-function closePopup(){
-
-document.getElementById("popup").style.display="none";
-
-if(pendingLink!=""){
-
-window.open(pendingLink,"_blank");
-
-pendingLink="";
-
-}
-
-}
-
-function bindStudyButtons(){
-
-document.querySelectorAll(".studyBtn").forEach(btn=>{
-
-btn.onclick=function(e){
-
-e.preventDefault();
-
-pendingLink=this.href;
-
-document.getElementById("popup").style.display="flex";
-
-};
-
-});
-
-}
-
-document.getElementById("popup").onclick=function(e){
-
-if(e.target==this){
-
-closePopup();
-
-}
-
-};
-
-</script>
-
-<div class="notice">
-
-<marquee scrollamount="5">
-
-📢 MADXROHIT BIHAR App पूरी तरह निःशुल्क (FREE) है। इस App के लिए किसी भी व्यक्ति को कोई भुगतान न करें। यदि कोई आपसे पैसे की मांग करता है, तो कृपया तुरंत Telegram पर SMS करो <b>@Study_Rohit</b> पर इसकी सूचना दें। ❤️ अपने सभी दोस्तों और Study Groups में इस App को ज़रूर Share करें। जितना अधिक आप लोग Share करेंगे, उतने ही अधिक नए Apps, Courses और Premium Features नियमित रूप से जोड़े जाएंगे। आपका सहयोग हमारे लिए सबसे बड़ी ताकत है। 🙏🚀
-
-</marquee>
 
 </div>
 
