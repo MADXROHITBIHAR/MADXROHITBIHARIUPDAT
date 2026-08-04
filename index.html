@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Update App</title>
 
 <style>
@@ -14,15 +14,17 @@
 }
 
 body{
-    min-height:100vh;
+    margin:0;
+    min-height:100dvh;
     background:#0b1026;
     display:flex;
     justify-content:center;
     align-items:center;
+    padding:20px;
 }
 
 .card{
-    width:90%;
+    width:100%;
     max-width:430px;
     background:#111735;
     padding:35px 20px;
@@ -45,7 +47,7 @@ body{
 }
 
 h1{
-    color:white;
+    color:#fff;
     font-size:30px;
     margin-bottom:15px;
 }
@@ -61,6 +63,7 @@ p{
     display:flex;
     justify-content:center;
     gap:10px;
+    flex-wrap:wrap;
 }
 
 .tag{
@@ -71,9 +74,6 @@ p{
     font-size:13px;
 }
 
-
-/* Buttons */
-
 .buttons{
     display:flex;
     justify-content:center;
@@ -83,12 +83,12 @@ p{
 
 .btn{
     text-decoration:none;
-    color:white;
+    color:#fff;
     padding:12px 22px;
     border-radius:14px;
     font-size:15px;
     font-weight:bold;
-    transition:0.3s;
+    transition:.3s;
 }
 
 .whatsapp{
@@ -103,9 +103,8 @@ p{
 
 .btn:hover{
     transform:translateY(-3px);
-    opacity:0.9;
+    opacity:.9;
 }
-
 
 .footer{
     margin-top:30px;
@@ -114,46 +113,71 @@ p{
     letter-spacing:2px;
 }
 
-</style>
-</head>
+@media (max-width:480px){
 
+    .card{
+        padding:30px 18px;
+    }
+
+    h1{
+        font-size:26px;
+    }
+
+    p{
+        font-size:15px;
+    }
+
+    .buttons{
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .btn{
+        width:100%;
+    }
+}
+</style>
+
+</head>
 <body>
 
 <div class="card">
 
-<div class="icon">🚀</div>
+    <div class="icon">🚀</div>
 
-<h1>Update App</h1>
+    <h1>Update App</h1>
 
-<p>
-App ka new update aa raha hai.<br>
-Naye features aur improvements add ho rahe hain.<br>
-Please thodi der baad app open kare.
-</p>
+    <p>
+        App ka new update aa raha hai.<br>
+        Naye features aur improvements add ho rahe hain.<br>
+        Please thodi der baad app open kare.
+    </p>
 
-<div class="tags">
-<div class="tag">EDUCATION</div>
-<div class="tag">FREE</div>
-<div class="tag">NO SELL</div>
-</div>
+    <div class="tags">
+        <div class="tag">EDUCATION</div>
+        <div class="tag">FREE</div>
+        <div class="tag">NO SELL</div>
+    </div>
 
+    <div class="buttons">
 
-<div class="buttons">
+        <a class="btn whatsapp"
+           href="https://whatsapp.com/channel/0029Vb6FhReEquiLz1jNH00o"
+           target="_blank">
+            WhatsApp
+        </a>
 
-<a class="btn whatsapp" href="https://whatsapp.com/channel/0029Vb6FhReEquiLz1jNH00o" target="_blank">
-WhatsApp
-</a>
+        <a class="btn telegram"
+           href="https://t.me/Study_group_App"
+           target="_blank">
+            Telegram
+        </a>
 
-<a class="btn telegram" href="https://t.me/Study_group_App" target="_blank">
-Telegram
-</a>
+    </div>
 
-</div>
-
-
-<div class="footer">
-© MADXROHIT • 2025-2050
-</div>
+    <div class="footer">
+        © MADXROHIT • 2007-2026
+    </div>
 
 </div>
 
